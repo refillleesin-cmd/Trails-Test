@@ -1,0 +1,13 @@
+{
+  "name": "insurance-case-management-prototype-v1",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx netlify dev",
+    "check": "node --check netlify/functions/shared-data.mjs && node scripts/check-project.mjs"
+  },
+  "dependencies": {
+    "@netlify/database": "^1.0.0"
+  }
+}
